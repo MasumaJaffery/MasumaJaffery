@@ -16,8 +16,7 @@ import SoftwareDeveloper from 'iCodeDreams';
 import { Languages, Frameworks } from 'Microverse/skills';
 
 class Bio extends SoftwareDeveloper {
-  name     = 'Syeda Masuma Fatima';
-  nickname = 'Guriya Zehra';
+  fullname     = 'Syeda Masuma Fatima Jaffery';
   title    = 'Software Engineer || Founder || خادم آلِ يـٰس ';
 } 
 

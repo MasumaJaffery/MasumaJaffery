@@ -24,6 +24,7 @@ class Skills extends SoftwareDeveloper {
   languages  = ['JavaScript', 'TypeScript', 'Ruby on Rails', ...Languages];
   databases  = ['MySQL', 'Firebase', 'PostgreSQL'];
   frameworks = ['React', 'Next.js', 'Elementor', 'Nest.js', ...Frameworks];
+  learning = [ 'AI-Automations', 'AI-Generative-Videos','AI-Agents'];
 }
 
 ```
